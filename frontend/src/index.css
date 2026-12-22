@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  body {
+    @apply bg-[#ECE8DF] text-[#1B3B2B] dark:bg-[#0D1D15] dark:text-[#F5F3EE] transition-colors duration-200;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+  }
+}
+
+/* Artisanal Paper Surface with Subtle Sage/Copper Grid Lines */
+.bg-parchment-grid {
+  background-color: #F5F3EE;
+  background-image:
+    linear-gradient(to right, rgba(110, 139, 116, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 125, 75, 0.075) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.dark .bg-parchment-grid {
+  background-color: #11241B;
+  background-image:
+    linear-gradient(to right, rgba(139, 168, 142, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 125, 75, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+/* Custom subtle scrollbars in Sage & Paper */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(110, 139, 116, 0.42);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 125, 75, 0.65);
+}
+
+/* 3D Flip Card utility for StudyMate Flashcards */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Accessible keyboard focus ring in Copper & Sage */
+*:focus-visible {
+  outline: 2px solid #B87D4B;
+  outline-offset: 2px;
+}
