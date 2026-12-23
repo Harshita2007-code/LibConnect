@@ -405,35 +405,7 @@ export default function LandingPage() {
   </div>
 )}
 
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
-                  <button
-                    onClick={() =>
-                      handleEnterPortal('student', `/student/reader/${activeHeroBook.id}`)
-                    }
-                    className="px-3.5 py-2.5 rounded-xl bg-[#2B5B43] hover:bg-[#6E8B74] text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
-                  >
-                    <TabletSmartphone className="w-3.5 h-3.5 text-[#8BA88E]" />
-                    <span>Flex Reader</span>
-                  </button>
-                  <button
-                    onClick={() =>
-                      handleEnterPortal('student', `/student/studymate/${activeHeroBook.id}`)
-                    }
-                    className="px-3.5 py-2.5 rounded-xl bg-[#234B37] hover:bg-[#274B3C] text-[#F5F3EE] border border-white/10 text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
-                  >
-                    <GraduationCap className="w-3.5 h-3.5 text-[#B87D4B]" />
-                    <span>StudyMate</span>
-                  </button>
-                  <button
-                    onClick={() =>
-                      handleEnterPortal('student', `/student/book/${activeHeroBook.id}`)
-                    }
-                    className="px-3.5 py-2.5 rounded-xl bg-[#B87D4B] hover:bg-[#C68B59] text-white text-xs font-bold flex items-center justify-center gap-1.5 transition-colors"
-                  >
-                    <span>Book Details</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
-                </div>
+                
               </div>
             </div>
           </div>
